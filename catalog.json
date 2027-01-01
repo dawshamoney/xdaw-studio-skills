@@ -1,0 +1,322 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "XDaw Studio — all products",
+ "description": "Every XDaw Studio product with its official store and buy link. This catalog is auto-generated; buy on Agensi, Fab, Gumroad or itch.io — XDaw Studio's own site never takes payments.",
+ "url": "https://xdaw-studio.vercel.app/catalog.json",
+ "numberOfItems": 12,
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Product",
+    "name": "MegaUI Game UI Builder",
+    "description": "The AI agent skill that generates complete Unity game UI for you",
+    "url": "https://xdaw-studio.vercel.app/products/megaui-game-ui-builder/",
+    "category": "unity game ui, ai agent skill, ui toolkit, ugui, hud, inventory ui, menu ui",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 23.77,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/megaui-game-ui-builder",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Product",
+    "name": "MegaUI — Game UI Design System",
+    "description": "The complete Unity UI vocabulary: 2,672 components in four art directions",
+    "url": "https://xdaw-studio.vercel.app/products/megaui-design-system/",
+    "category": "unity ui kit, game ui assets, hud kit, unity package, gui bundle",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 49.99,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.fab.com/listings/02785c14-223f-4e20-9bcb-9728a47a588d",
+     "seller": {
+      "@type": "Organization",
+      "name": "Fab"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Product",
+    "name": "Arabic RTL Game Localization",
+    "description": "Arabic, engineered — not guessed: audit, glossary, mirroring and QA",
+    "url": "https://xdaw-studio.vercel.app/products/arabic-rtl-localization/",
+    "category": "arabic game localization, rtl ui, unity arabic, mena game release, تعريب ألعاب",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 19,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/arabic-rtl-game-localization-unity-qa-mirroring",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Product",
+    "name": "Keyword Research Pro",
+    "description": "Keyword research from real data — never invented numbers",
+    "url": "https://xdaw-studio.vercel.app/products/keyword-research-pro/",
+    "category": "keyword research, seo tools, keyword clustering, content briefs, search console",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 7.65,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/keyword-research-pro-clusters-quick-wins-briefs",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Product",
+    "name": "Game UI QA Auditor",
+    "description": "Pre-release QA for game UI: contrast, touch targets, fonts and states — scored",
+    "url": "https://xdaw-studio.vercel.app/products/game-ui-qa-auditor/",
+    "category": "game ui qa, accessibility, wcag, unity ui audit, ui testing, touch targets",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 10.19,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/game-ui-qa-auditor-contrast-touch-state-checks",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Product",
+    "name": "Steam Store Page Pro",
+    "description": "Write & audit Steam store pages that wishlist — within Steam's real limits",
+    "url": "https://xdaw-studio.vercel.app/products/steam-store-page-pro/",
+    "category": "steam store page, wishlists, indie game marketing, steam tags, capsule art",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 14,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/steam-store-page-pro-write-audit-pages-that-wishlist",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Product",
+    "name": "Game Launch Checklist",
+    "description": "Your whole game launch, dated: a free T-45 to T+7 release plan",
+    "url": "https://xdaw-studio.vercel.app/products/game-launch-checklist/",
+    "category": "game launch checklist, indie dev, release planning, steam launch, free tool",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 0,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/game-launch-checklist-indie-release-planner-free",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "item": {
+    "@type": "Product",
+    "name": "Photo Morph Styler",
+    "description": "Turn any photo into a matching cartoon, anime, pixel, plush, clay or 3D version of itself",
+    "url": "https://xdaw-studio.vercel.app/products/photo-morph-styler/",
+    "category": "photo to cartoon, anime avatar maker, pixel art converter, plush toy design, sticker maker, ai image styles",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 7.55,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.agensi.io/skills/photo-morph-styler",
+     "seller": {
+      "@type": "Organization",
+      "name": "Agensi"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 9,
+   "item": {
+    "@type": "Product",
+    "name": "PixelForge — Sprite Sheet Maker",
+    "description": "An offline sprite-sheet maker and pixel art studio in one HTML file",
+    "url": "https://xdaw-studio.vercel.app/products/pixelforge/",
+    "category": "sprite sheet maker, pixel art tool, atlas packer, 2d game assets",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 5.99,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.fab.com/listings/38a95de5-f466-41f1-86a2-a39051d349fa",
+     "seller": {
+      "@type": "Organization",
+      "name": "Fab"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 10,
+   "item": {
+    "@type": "Product",
+    "name": "NOVA Complete — Pentest Console",
+    "description": "A self-hosted penetration-testing operations platform, fully offline",
+    "url": "https://xdaw-studio.vercel.app/products/nova-complete/",
+    "category": "pentest console, security software, offline security tools, red team",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 5000,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://xdaw.gumroad.com/l/xDaw_NoVa",
+     "seller": {
+      "@type": "Organization",
+      "name": "Gumroad"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "item": {
+    "@type": "Product",
+    "name": "Little Hours — Cozy Café Pixel Pack",
+    "description": "49 cozy café sprites with a free 10-sprite demo to try first",
+    "url": "https://xdaw-studio.vercel.app/products/little-hours/",
+    "category": "pixel art assets, cozy game assets, cafe sprites, 2d tileset, itch.io",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 2.99,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://dawshax.itch.io/little-hours-cozy-caf-pixel-asset-pack",
+     "seller": {
+      "@type": "Organization",
+      "name": "itch.io"
+     }
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "item": {
+    "@type": "Product",
+    "name": "Free Resources Pack",
+    "description": "The whole free XDaw library: specs, glossary, themes, tokens and guides",
+    "url": "https://xdaw-studio.vercel.app/products/free-resources-pack/",
+    "category": "free game dev resources, unity ui screen specs, arabic glossary, design tokens, free guides",
+    "brand": {
+     "@type": "Brand",
+     "name": "XDaw Studio"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": 0,
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://xdaw-studio.vercel.app/unity-ui-screens/",
+     "seller": {
+      "@type": "Organization",
+      "name": "XDaw Studio (this site)"
+     }
+    }
+   }
+  }
+ ]
+}
