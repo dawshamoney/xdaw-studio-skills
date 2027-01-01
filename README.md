@@ -48,11 +48,28 @@ Product pages, specs and demos: https://xdaw-studio.vercel.app
 - [Arabic RTL Game Localization Guide](https://xdaw-studio.vercel.app/arabic-rtl-game-localization/)
 - [Keyword Research Guide](https://xdaw-studio.vercel.app/keyword-research/)
 - [Photo to Cartoon with an AI Agent](https://xdaw-studio.vercel.app/photo-to-cartoon-ai-agent/)
+- [How to Write a SKILL.md](https://xdaw-studio.vercel.app/how-to-write-a-skill-md/)
+- [UI Toolkit vs uGUI: Which to Choose](https://xdaw-studio.vercel.app/unity-ui-toolkit-vs-ugui/)
+- [Steam Pricing Guide for Indies](https://xdaw-studio.vercel.app/steam-pricing-guide/)
+- [Mobile Game UI Design](https://xdaw-studio.vercel.app/mobile-game-ui-design-guide/)
+- [Game Settings Menu Design](https://xdaw-studio.vercel.app/game-settings-menu-guide/)
+- [Godot Game UI Design Guide](https://xdaw-studio.vercel.app/godot-game-ui-design-guide/)
+- [Unreal Engine UMG UI Guide](https://xdaw-studio.vercel.app/unreal-engine-umg-ui-guide/)
+- [AI Agent Skills for Frontend & Web Developers](https://xdaw-studio.vercel.app/ai-agent-skills-for-frontend-developers/)
+- [RPG UI Design](https://xdaw-studio.vercel.app/rpg-game-ui-design-guide/)
+- [Horror Game UI Design](https://xdaw-studio.vercel.app/horror-game-ui-design/)
+- [Cozy Game UI Design](https://xdaw-studio.vercel.app/cozy-game-ui-design-guide/)
+- [Game Localization QA Guide](https://xdaw-studio.vercel.app/game-localization-qa-guide/)
+- [Indie Game Marketing with No Budget](https://xdaw-studio.vercel.app/indie-game-marketing-no-budget/)
+- [Achievement & Trophy UI Design](https://xdaw-studio.vercel.app/achievements-trophy-ui-design/)
+- [Leaderboard UI Design](https://xdaw-studio.vercel.app/leaderboard-ui-design-guide/)
+- [Steam Early Access Guide](https://xdaw-studio.vercel.app/steam-early-access-guide/)
+- All 45 free guides: https://xdaw-studio.vercel.app/site-map/
 - Machine-readable catalog (JSON-LD): https://xdaw-studio.vercel.app/catalog.json
 
 ## Keywords
 
-AI agent skills · SKILL.md · Claude Code skills · Cursor skills · Codex skills · Unity game UI · game UI builder · Arabic RTL localization · game UI QA · Steam store page · Steam capsule · keyword research tool · photo to cartoon AI · game launch checklist · pixel art sprite sheet · ethical penetration testing console
+AI agent skills · SKILL.md · Claude Code skills · Cursor skills · Codex skills · Unity game UI · Godot UI · Unreal UMG · game UI builder · Arabic RTL localization · game UI QA · Steam store page · Steam capsule · keyword research tool · photo to cartoon AI · game launch checklist · pixel art sprite sheet · ethical penetration testing console
 
 ---
 Commercial skills by XDaw Studio — all rights reserved. Showcase material in this repo may be shared with attribution; full editions are sold on Agensi/Fab/Gumroad/itch.io and may not be redistributed.
