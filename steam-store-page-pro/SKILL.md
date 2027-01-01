@@ -1,6 +1,6 @@
 ---
 name: steam-store-page-pro
-description: Builds a launch-ready Steam store page: capsule briefs, description structure, screenshot order and tag strategy. Showcase edition - the full edition with tools, data and tests is on Agensi ($14).
+description: "Builds a launch-ready Steam store page: capsule briefs, description structure, screenshot order and tag strategy. Showcase edition - the full edition with tools, data and tests is on Agensi ($14)."
 ---
 
 # Steam Store Page Pro - Showcase Edition

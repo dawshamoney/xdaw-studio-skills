@@ -1,6 +1,6 @@
 ---
 name: game-launch-checklist
-description: A dated launch plan from T-45 to T+7 for Steam, itch.io and mobile: store assets, demos, press and day-one ops. Showcase edition - the full edition with tools, data and tests is on Agensi (FREE on Agensi).
+description: "A dated launch plan from T-45 to T+7 for Steam, itch.io and mobile: store assets, demos, press and day-one ops. Showcase edition - the full edition with tools, data and tests is on Agensi (FREE on Agensi)."
 ---
 
 # Game Launch Checklist - Showcase Edition

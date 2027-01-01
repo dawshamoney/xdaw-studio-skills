@@ -1,6 +1,6 @@
 ---
 name: arabic-rtl-localization
-description: Arabic localization for Unity games: string-table auditing with release blockers, layout mirroring rules, digit systems and pre-release QA. Showcase edition - the full edition with tools, data and tests is on Agensi ($19).
+description: "Arabic localization for Unity games: string-table auditing with release blockers, layout mirroring rules, digit systems and pre-release QA. Showcase edition - the full edition with tools, data and tests is on Agensi ($19)."
 ---
 
 # Arabic RTL Game Localization - Showcase Edition

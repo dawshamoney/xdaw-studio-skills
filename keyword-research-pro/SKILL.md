@@ -1,6 +1,6 @@
 ---
 name: keyword-research-pro
-description: Data-first keyword research: clustering, intent and difficulty scoring, and Search Console quick wins from your real data - never invented metrics. Showcase edition - the full edition with tools, data and tests is on Agensi ($7.65 launch deal (was $9)).
+description: "Data-first keyword research: clustering, intent and difficulty scoring, and Search Console quick wins from your real data - never invented metrics. Showcase edition - the full edition with tools, data and tests is on Agensi ($7.65 launch deal (was $9))."
 ---
 
 # Keyword Research Pro - Showcase Edition
